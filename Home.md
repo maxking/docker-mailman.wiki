@@ -6,10 +6,10 @@ Mailman Core
 
 |image tag   | Mailman Core Version   | Mailman-Hyperkitty Version  | 
 |------------|------------------------|-----------------------------|
-| 0.1        |   3.1.0                |  1.1.0                      |
+| 0.1.x      |   3.1.0                |  1.1.0                      |
 
 Mailman Web
 
 | image tag  | Postorius  | Hyperkitty  | MailmanClient   | Django-Mailman3 |
 |------------|------------|-------------|-----------------|-----------------|
-| 0.1        |  1.1.0     | 1.1.0       |   3.1.0         | 1.1.0           |
+| 0.1.x      |  1.1.0     | 1.1.0       |   3.1.0         | 1.1.0           |
