@@ -21,6 +21,6 @@ Traceback (most recent call last):
 ModuleNotFoundError: No module named 'paintstore'
 ```
 
-This is because on Jan 20th, Hyperkitty [removed dependency on 'paintstore'](https://gitlab.com/mailman/hyperkitty/merge_requests/121) and hence the settings needs to be updated for that.
+This is because on Jan 20th, Hyperkitty [removed dependency on `paintstore`](https://gitlab.com/mailman/hyperkitty/merge_requests/121) and hence the settings needs to be updated for that.
 
 **SOLUTION**: Remove `paintstore` from your `INSTALLED_APPS`.
