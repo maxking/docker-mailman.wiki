@@ -1,5 +1,25 @@
 Complete Nginx configuration for docker-mailman including SSL setup.
 
+## Install
+First, you need to install Nginx and certbot (to setl Let's encrypt certificate) using your package manager. For Ubuntu/Debian systems run:
+
+```
+$ sudo apt install nginx certbot certbot-nginx
+```
+## Get TLS certs
+
+To setup TLS certificates first, you can run:
+```
+$ sudo certbot --nginx
+# Follow the prompts from this command and requires the port 443 to be allowed in your firewall. 
+```
+
+You can refer to the [official documentation of certbot](https://certbot.eff.org/lets-encrypt/ubuntufocal-nginx) for more details or any issues you might have. Do note that official documentation suggest using snaps for installing while I prefer using simple apt packages instead.
+
+## Final configuration for Nginx
+
+**Replace mailman.araj.me with your domain**.
+
 ```
 server {
         # SSL configuration
